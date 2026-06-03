@@ -28,7 +28,7 @@ The system image must have the following lightweight deployment packages install
 
 ## 📂 Repository Contents
 
-* `yolo26n_strict_int8_vela.tflite`: The compiled, fully-quantized INT8 neural network model asset. **96.5% of its layers map directly to the NPU gates.**
+* `yolo26n_imx93_vela.tflite`: The compiled, fully-quantized INT8 neural network model asset. **96.5% of its layers map directly to the NPU gates.**
 * `deploy.py`: The deployment execution script that loads the model via the NPU delegate, converts images to signed INT8, and runs inference.
 * `README.md`: System requirement documentation.
 
