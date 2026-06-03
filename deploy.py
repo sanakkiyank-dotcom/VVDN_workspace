@@ -3,7 +3,7 @@ import cv2
 import tflite_runtime.interpreter as tflite
 
 npu_driver = tflite.load_delegate('/usr/lib/libethosu_delegate.so')
-interpreter = tflite.Interpreter(model_path='yolo26n_strict_int8_vela.tflite', experimental_delegates=[npu_driver])
+interpreter = tflite.Interpreter(model_path='yolo26n_imx93_vela.tflite', experimental_delegates=[npu_driver])
 interpreter.allocate_tensors()
 
 input_details = interpreter.get_input_details()
