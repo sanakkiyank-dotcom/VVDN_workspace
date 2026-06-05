@@ -41,6 +41,25 @@ Once you boot into the i.MX93 board terminal, execute the following commands to 
 ```bash
 # 1. Clone the deployment workspace
 git clone https://github.com/sanakkiyank-dotcom/VVDN_workspace.git
+
+if git command does not working use this method since it is connected via terminal serial to system copy the file in system then send it using this 
+1.In the top menu of Tera Term, click File.
+2.Hover over Transfer ➔ ZMODEM ➔ click Send....Select the workspace.zip file you just created on your PC and click Open.
+3.A progress bar will appear. Wait for it to hit 100% and close automatically.
+4. Unzip and Run on the i.MX93
+in imx board side
+# 1. Check that the zip file is there
+ls -la
+
+# 2. Unzip the archive
+unzip workspace.zip
+
+# 3. Enter the extracted folder
+cd VVDN_workspace
+
+# 4. Verify your python code and .tflite model are inside
+ls -la
+
 cd VVDN_workspace
 
 # 2. Drop a verification image into the folder named 'test_input.jpg'
