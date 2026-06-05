@@ -3,7 +3,7 @@ import subprocess
 import os
 
 # Define the libraries we need to inspect
-required_libraries = ['numpy', 'cv2', 'tflite_runtime']
+required_libraries = ['numpy', 'opencv-python', 'tflite-runtime']
 
 print("==================================================")
 print("🔍 STARTING SYSTEM ENVIRONMENT CHECK FOR i.MX93 NPU")
