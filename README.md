@@ -52,7 +52,7 @@ in imx board side
 ls -la
 
 # 2. Unzip the archive
-unzip workspace.zip
+tar -xvf workspace.tar
 
 # 3. Enter the extracted folder
 cd VVDN_workspace
